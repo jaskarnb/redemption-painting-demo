@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redemption Painting LLC | Interior & Exterior Painting in Greenwood, IN</title>
+<meta name="description" content="Professional interior and exterior painting for homes and businesses in Greenwood, Indiana. Clean lines, honest quotes. Email redemptionpaintingllc@gmail.com.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#5e7a5e;--sage-dark:#3c523c;--char:#26282a;--paper:#f7f5f1;--ink:#26282a;--muted:#6b6f68;--gold:#c9a24b;}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.12;font-weight:700}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(247,245,241,.93);backdrop-filter:blur(8px);border-bottom:1px solid #e6e2da}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1080px;margin:0 auto}
+.logo{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.35rem;color:var(--char)}
+.logo span{color:var(--sage)}
+.call-btn{background:var(--char);color:#fff;text-decoration:none;padding:10px 24px;border-radius:2px;font-weight:600;font-size:.9rem;letter-spacing:.02em;transition:background .2s}
+.call-btn:hover{background:var(--sage-dark)}
+header{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://d8j0ntlcm91z4.cloudfront.net/user_3FgpC0fxBYrDNiFr0ZR1hP00Bzd/hf_20260702_204525_a81a6170-dd65-45eb-bda9-b9c8868dc019.png') center/cover;animation:slowzoom 18s ease-out forwards}
+@keyframes slowzoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(24,26,24,.78) 0%,rgba(24,26,24,.42) 55%,rgba(24,26,24,.1) 100%)}
+.hero-content{position:relative;z-index:2;color:#fff;padding:80px 0;max-width:620px}
+.eyebrow{display:inline-block;border:1px solid rgba(201,162,75,.7);color:#e9d5a8;padding:6px 16px;font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-bottom:22px}
+.hero-content h1{font-size:clamp(2.4rem,5.8vw,4rem);margin-bottom:18px}
+.hero-content p{font-size:1.1rem;color:#e7e5df;margin-bottom:32px;max-width:500px}
+.btn-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 32px;font-weight:600;text-decoration:none;font-size:.95rem;letter-spacing:.02em;border-radius:2px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#241d0e}
+.btn-ghost{border:1px solid rgba(255,255,255,.65);color:#fff}
+section{padding:84px 0}
+.center{text-align:center}
+.kicker{color:var(--sage);font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:.75rem}
+h2{font-size:clamp(2rem,4vw,2.8rem);margin:10px 0 14px}
+.sub{color:var(--muted);max-width:560px;margin:0 auto 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:#fff;border:1px solid #e8e4dc;padding:34px 28px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(38,40,42,.1)}
+.card .ic{font-size:1.7rem;margin-bottom:14px}
+.card h3{font-size:1.45rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.94rem}
+.stats{background:var(--char);color:#fff}
+.stats .grid{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));text-align:center}
+.stat b{font-family:'Cormorant Garamond',serif;font-size:3rem;display:block;color:var(--gold)}
+.stat span{color:#b9bcb6;font-size:.92rem}
+.quote-card{background:#fff;border:1px solid #e8e4dc;padding:30px}
+.quote-card p{font-style:italic;margin-bottom:14px;font-size:.97rem}
+.quote-card .who{font-weight:600;color:var(--sage-dark);font-size:.88rem}
+.stars{color:var(--gold);letter-spacing:3px;margin-bottom:10px}
+.note{font-size:.8rem;color:var(--muted);margin-top:20px;text-align:center}
+.process{background:#eeeae2}
+.step{display:flex;gap:18px;align-items:flex-start;background:#fff;border:1px solid #e8e4dc;padding:26px}
+.step b{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--sage);line-height:1}
+.step h3{font-size:1.3rem;margin-bottom:6px}
+.step p{color:var(--muted);font-size:.92rem}
+.cta{background:linear-gradient(135deg,var(--sage-dark) 0%,var(--char) 100%);color:#fff;padding:70px 40px;text-align:center;margin:0 24px}
+.cta h2{color:#fff}
+.cta p{color:#d5d9d0;margin-bottom:30px}
+.contact-line{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;margin-top:28px;color:#d5d9d0;font-size:.95rem}
+footer{padding:36px 24px;text-align:center;color:var(--muted);font-size:.85rem}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.hero-bg{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="nav-in">
+<div class="logo">Redemption <span>Painting</span></div>
+<a class="call-btn" href="mailto:redemptionpaintingllc@gmail.com">Free Estimate</a>
+</div></nav>
+
+<header>
+<div class="hero-bg"></div>
+<div class="wrap"><div class="hero-content">
+<span class="eyebrow">Interior · Exterior · Greenwood, Indiana</span>
+<h1>Walls worth a second look.</h1>
+<p>Professional painting with clean lines, honest quotes, and a crew that treats your home like their own.</p>
+<div class="btn-row">
+<a class="btn btn-gold" href="mailto:redemptionpaintingllc@gmail.com">Get a Free Estimate</a>
+<a class="btn btn-ghost" href="#services">Our Work</a>
+</div>
+</div></div>
+</header>
+
+<section id="services">
+<div class="wrap center">
+<span class="kicker">Services</span>
+<h2>Every surface, done right</h2>
+<p class="sub">Residential and commercial painting across Greenwood and the southside.</p>
+<div class="grid">
+<div class="card reveal"><div class="ic">🖌️</div><h3>Interior Painting</h3><p>Walls, ceilings, trim, and cabinets — crisp edges, even coats, and furniture protected like it's ours.</p></div>
+<div class="card reveal"><div class="ic">🏡</div><h3>Exterior Painting</h3><p>Siding, trim, doors, and decks with proper prep and weather-grade products that last Indiana seasons.</p></div>
+<div class="card reveal"><div class="ic">🧱</div><h3>Prep & Repair</h3><p>Drywall patching, caulking, and surface prep — because great paint starts under the paint.</p></div>
+</div>
+</div>
+</section>
+
+<section class="stats">
+<div class="wrap"><div class="grid">
+<div class="stat reveal"><b data-count="200">0</b><span>Rooms transformed</span></div>
+<div class="stat reveal"><b data-count="2">0</b><span>Coat minimum, always</span></div>
+<div class="stat reveal"><b data-count="100">0</b><span>% cleanup guarantee</span></div>
+</div></div>
+</section>
+
+<section class="process">
+<div class="wrap center">
+<span class="kicker">How It Works</span>
+<h2>From quote to clean-up</h2>
+<p class="sub">A simple process with no surprises on the invoice.</p>
+<div class="grid">
+<div class="step reveal"><b>1</b><div><h3>Free Estimate</h3><p>Send photos or book a walkthrough. You get a clear, itemized quote — fast.</p></div></div>
+<div class="step reveal"><b>2</b><div><h3>Prep & Paint</h3><p>We protect your space, prep every surface, and paint on schedule.</p></div></div>
+<div class="step reveal"><b>3</b><div><h3>Walkthrough</h3><p>You inspect every wall with us before we call it done. Touch-ups on the spot.</p></div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap center">
+<span class="kicker">Testimonials</span>
+<h2>What clients say</h2>
+<p class="sub">Real reviews from our Facebook page go here.</p>
+<div class="grid">
+<div class="quote-card reveal"><div class="stars">★★★★★</div><p>"The lines are so clean it looks like the trim was replaced. Fantastic work."</p><div class="who">— Homeowner, Greenwood</div></div>
+<div class="quote-card reveal"><div class="stars">★★★★★</div><p>"Showed up on time, finished early, and left the house cleaner than they found it."</p><div class="who">— Homeowner, Center Grove</div></div>
+<div class="quote-card reveal"><div class="stars">★★★★★</div><p>"Fair price and zero drama. Our whole main floor looks brand new."</p><div class="who">— Homeowner, Bargersville</div></div>
+</div>
+<p class="note">Sample layout — your real Facebook reviews will be pulled in here.</p>
+</div>
+</section>
+
+<section>
+<div class="cta reveal">
+<h2>Ready for a fresh coat?</h2>
+<p>Free estimates for interior and exterior projects across the southside.</p>
+<a class="btn btn-gold" href="mailto:redemptionpaintingllc@gmail.com">Email for a Free Estimate</a>
+<div class="contact-line">
+<span>📧 redemptionpaintingllc@gmail.com</span>
+<span>📍 704 S State Rd 135, Greenwood, IN</span>
+<span>🕗 Mon–Sat</span>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Redemption Painting LLC · Greenwood, Indiana<br>
+<em>Website demo prepared for Redemption Painting LLC.</em>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+const cobs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target,t=+el.dataset.count,d=1400,s=performance.now();
+const step=n=>{const p=Math.min((n-s)/d,1);el.textContent=Math.floor(p*t)+(p===1&&t===100?'%':(p===1&&t===200?'+':''));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);cobs.unobserve(el)}}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cobs.observe(el));
+</script>
+</body>
+</html>
